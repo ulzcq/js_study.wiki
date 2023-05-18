@@ -80,17 +80,15 @@
 - prompt : `result = prompt(title, [default]);`  실행 시 다음 같은 모달 창 띄어줌
     - 사용자가 입력 필드에 기재한 문자열을 반환. 사용자가 입력을 취소한 경우는 `null` 반환
     
-    > **인수를 감싸는 대괄호 `[...]`의 의미**
-    > 
-    > 
-    > `default`를 감싸는 대괄호는 이 매개변수가 필수가 아닌 선택값이라는 것을 의미
-    > 
+> **인수를 감싸는 대괄호 `[...]`의 의미**
+> `default`를 감싸는 대괄호는 이 매개변수가 필수가 아닌 선택값이라는 것을 의미
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/af4f2d6f-9eb6-4444-a263-a22fd6c5600a/Untitled.png)
+<img src="https://github.com/ulzcq/js_study/assets/43891587/4c455d29-3091-495a-a648-0e113fee3783.png" width="50%" height="50%"/>
 
 - confirm : question(질문)을 받아 띄우고 확인버튼을 누르면 true, 그외는 false
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/790b1838-9d9a-458f-ae99-258c1c7940da/Untitled.png)
+<img src="https://github.com/ulzcq/js_study/assets/43891587/fcdcd8bc-f1be-4346-b90e-2b6d2cd321cb.png" width="50%" height="50%"/>
+
 
 **2.7 형 변환**
 
