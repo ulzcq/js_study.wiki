@@ -29,6 +29,9 @@
 - [객체로서의 함수와 기명 함수 표현식]
 - [new Function 문법]
 - [setTimeout과 setInterval을 이용한 호출 스케줄링](https://github.com/ulzcq/js_study/wiki/6.8-setTimeout%EA%B3%BC-setInterval%EC%9D%84-%EC%9D%B4%EC%9A%A9%ED%95%9C-%ED%98%B8%EC%B6%9C-%EC%8A%A4%EC%BC%80%EC%A4%84%EB%A7%81)
+- [call/apply와 데코레이터, 포워딩]
+- [함수 바인딩]
+- [화살표 함수 다시 살펴보기]
 
 ### 7. [객체 프로퍼티 설정](https://ko.javascript.info/object-properties)
 
