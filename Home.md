@@ -10,6 +10,9 @@
 ### 1. 소개(생략)
 
 ### 2. [자바스크립트 기본](https://ko.javascript.info/first-steps)
+- [코드 구조, 엄격모드, 변수와 상수, 자료형, alert, prompt, confirm, 형변환, 연산자](
+- [if와 ?를 사용한 조건처리, nullish 병합 연산자, while문과 for문, switch문](
+- [함수 및 함수 표현식⭐, 화살표 함수 기본](
 
 ### 3. [코드 품질](https://ko.javascript.info/code-quality)
 
