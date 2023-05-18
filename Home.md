@@ -24,7 +24,7 @@
 - [재귀와 스택] 생략
 - [나머지 매개변수와 스프레드 문법]
 - [변수의 유효범위와 클로저]
-- [오래된 var]()
+- [오래된 var](https://github.com/ulzcq/js_study/wiki/%EC%98%A4%EB%9E%98%EB%90%9C-var)
 - [전역 객체]
 - [객체로서의 함수와 기명 함수 표현식]
 - [new Function 문법]
