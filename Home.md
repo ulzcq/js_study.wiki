@@ -21,10 +21,10 @@
 ### 5. [자료구조와 자료형](https://ko.javascript.info/data-types)
 
 ### 6. [함수 심화학습](https://ko.javascript.info/advanced-functions) ⭐
-- [재귀와 스택]()
+- [재귀와 스택] 생략
 - [나머지 매개변수와 스프레드 문법]
 - [변수의 유효범위와 클로저]
-- [오래된 var]
+- [오래된 var]()
 - [전역 객체]
 - [객체로서의 함수와 기명 함수 표현식]
 - [new Function 문법]
