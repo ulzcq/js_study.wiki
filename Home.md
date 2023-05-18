@@ -34,6 +34,7 @@
 - [화살표 함수 다시 살펴보기]
 
 ### 7. [객체 프로퍼티 설정](https://ko.javascript.info/object-properties)
+- [객체 프로퍼티 플래그와 설명자, 프로퍼티 geeter/setter](https://github.com/ulzcq/js_study/wiki/7.-1-7.2-%ED%94%84%EB%A1%9C%ED%8D%BC%ED%8B%B0-%ED%94%8C%EB%9E%98%EA%B7%B8%EC%99%80-%EC%84%A4%EB%AA%85%EC%9E%90,-%ED%94%84%EB%A1%9C%ED%8D%BC%ED%8B%B0-getter-setter)
 
 ### 8. [프로토타입과 프로토타입 상속](https://ko.javascript.info/prototypes)
 
