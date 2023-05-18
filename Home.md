@@ -14,13 +14,21 @@
 - [if와 ?를 사용한 조건처리, nullish 병합 연산자, while문과 for문, switch문](
 - [함수 및 함수 표현식⭐, 화살표 함수 기본](
 
-### 3. [코드 품질](https://ko.javascript.info/code-quality)
+### 3. [코드 품질](https://ko.javascript.info/code-quality) -> 생략
 
 ### 4. [객체: 기본](https://ko.javascript.info/object-basics) ⭐
 
 ### 5. [자료구조와 자료형](https://ko.javascript.info/data-types)
 
 ### 6. [함수 심화학습](https://ko.javascript.info/advanced-functions) ⭐
+- [재귀와 스택]()
+- [나머지 매개변수와 스프레드 문법]
+- [변수의 유효범위와 클로저]
+- [오래된 var]
+- [전역 객체]
+- [객체로서의 함수와 기명 함수 표현식]
+- [new Function 문법]
+- [setTimeout과 setInterval을 이용한 호출 스케줄링]()
 
 ### 7. [객체 프로퍼티 설정](https://ko.javascript.info/object-properties)
 
