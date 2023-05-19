@@ -41,6 +41,7 @@
 ### 9. [클래스](https://ko.javascript.info/classes) ——> 나중에..
 
 ### 10. [에러 핸들링](https://ko.javascript.info/error-handling)
+- ['try..catch'와 에러 핸들링](https://github.com/ulzcq/js_study/wiki/10.1-'try..catch'%EC%99%80-%EC%97%90%EB%9F%AC-%ED%95%B8%EB%93%A4%EB%A7%81)
 
 ### 11. [프라미스와 async, await](https://ko.javascript.info/async) ⭐
 - [콜백](https://github.com/ulzcq/js_study/wiki/11.1-%EC%BD%9C%EB%B0%B1)
