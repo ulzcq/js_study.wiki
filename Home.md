@@ -43,9 +43,9 @@
 ### 10. [에러 핸들링](https://ko.javascript.info/error-handling)
 - ['try..catch'와 에러 핸들링](https://github.com/ulzcq/js_study/wiki/10.1-'try..catch'%EC%99%80-%EC%97%90%EB%9F%AC-%ED%95%B8%EB%93%A4%EB%A7%81)
 
-### 11. [프라미스와 async, await](https://ko.javascript.info/async) ⭐
+### 11. [프로미스와 async, await](https://ko.javascript.info/async) ⭐
 - [콜백](https://github.com/ulzcq/js_study/wiki/11.1-%EC%BD%9C%EB%B0%B1)
-
+- [프로미스](https://github.com/ulzcq/js_study/wiki/Promise-%ED%94%84%EB%A1%9C%EB%AF%B8%EC%8A%A4)
 ### 12. [제너레이터와 비동기 이터레이션](https://ko.javascript.info/generators-iterators) ⭐
 
 ### 13. [모듈](https://ko.javascript.info/modules) ⭐
