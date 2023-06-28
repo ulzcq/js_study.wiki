@@ -1,3 +1,5 @@
+https://www.youtube.com/watch?v=JB_yU6Oe2eE&t=27s
+
 ### Promise 란
 프로미스는 비동기 동작을 지원하는 javaScript object 클래스이다.
 
