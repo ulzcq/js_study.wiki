@@ -42,7 +42,7 @@ promise
 ## 콜백 지옥 예제를 프로미스를 사용해서 깔끔하게 바꿀수 있다
 적용 전 코드
 
-<img width="879" alt="image" src="https://github.com/ulzcq/js_study/assets/43891587/080fd7b2-bec6-4fd8-99c0-1321110cfe5e">
+<img width="825" alt="image" src="https://github.com/ulzcq/js_study/assets/43891587/ad2f3f55-ceaf-414b-b97e-0e741d2a90a1">
 <img width="886" alt="image" src="https://github.com/ulzcq/js_study/assets/43891587/b1ebd0cf-143d-407f-92aa-d18ddc91dab3">
 
 프로미스 적용 후
